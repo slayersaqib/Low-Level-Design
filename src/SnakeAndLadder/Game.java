@@ -79,10 +79,9 @@ public class Game {
             } else {
                 System.out.println("Hurray, Player " + curPlayer.getId() + " got another chance");
             }
-
         }
 
-        System.out.println("SnakeAndLadder.Game Over");
+        System.out.println("Game Over");
     }
 
 }
